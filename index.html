@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Seni Sevmemin 25 Sebebi ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="background"></div>
+    <section id="welcome">
+      <div class="welcome-card">
+        <div class="big-heart">❤️</div>
+        <h1>
+          Seni Sevmemin 25 Sebebi
+        </h1>
+        <p>Her kartın arkasında seni sevmemin sebeplerinden biri yazıyor.</p>
+        <button id="startBtn">Başla</button>
+      </div>
+    </section>
+    <section id="app" class="hidden">
+      <div class="header">
+        <div class="progress">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <span id="counter"> 1 / 100 </span>
+      </div>
+
+      <div class="scene">
+        <div class="card" id="card">
+          <div class="card-face front">
+            <div class="heart">❤️</div>
+
+            <h2 id="cardTitle">Sebep #1</h2>
+
+            <p>Açmak için dokun</p>
+          </div>
+
+          <div class="card-face back">
+            <h3>Seni Seviyorum ❤️</h3>
+
+            <p id="reasonText"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button id="prevBtn">← Önceki</button>
+
+        <button id="nextBtn">Sonraki →</button>
+      </div>
+    </section>
+
+    <div id="hearts"></div>
+
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+  </body>
+</html>
